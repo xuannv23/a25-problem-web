@@ -1,0 +1,17 @@
+{
+  "name": "a25-problem-preview-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Preview runtime cho hệ thống sự cố giao ban A25 (sandbox demo). Cùng API contract với backend .NET chính thức tại src/A25.Problem.Api.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "jszip": "^3.10.1",
+    "multer": "^1.4.5-lts.1"
+  }
+}
